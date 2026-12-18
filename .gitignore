@@ -1,0 +1,29 @@
+# --- Secrets: never commit these ---
+# Recovered WireGuard configurations
+*.conf
+UID-VPN-*
+# Raw UAPI dumps contain private keys in hex
+*.uapi.txt
+# DPAPI decrypt output
+*.decrypted.bin
+*.decrypted.txt
+*.CurrentUser.bin
+*.CurrentUser.txt
+*.LocalMachine.bin
+*.LocalMachine.txt
+*.SYSTEM.*.bin
+*.SYSTEM.*.txt
+# SYSTEM-context worker script is generated at runtime
+_dpapi_worker.ps1
+
+# --- Windows ---
+Thumbs.db
+desktop.ini
+*.lnk
+
+# --- Editor cruft ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
